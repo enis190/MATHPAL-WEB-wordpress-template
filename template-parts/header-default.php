@@ -4,24 +4,24 @@ $whatsapp = get_theme_mod('whatsapp_opcion');
 $whatsapp_link  = get_theme_mod('whatsapp_link_opcion');
 ?>
 
-<!-- <div class="cintillo_2026" role="region" aria-label="Promoción">
+ <div class="cintillo_2026" role="region" aria-label="Promoción">
     <a href="https://www.mathpal.us/shop/" class="cintillo_2026__link">
         <div class="cintillo_2026__inner">
             <img
                 class="cintillo_2026__img cintillo_2026__img--desktop"
-                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/CINTILLO-WEB-mathpal.gif"
-                alt="BlackFriday"
+                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/cintillo_navidad.jpeg"
+                alt=""
                 width="1924"
                 height="70"
                 decoding="async">
             <img
                 class="cintillo_2026__img cintillo_2026__img--mobile"
-                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/CINTILLO-WEB-mathpal.gif"
-                alt="BlackFriday"
+                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/cintillo_navidad.jpeg"
+                alt=""
                 decoding="async">
         </div>
     </a>
-</div>  -->
+</div>  
 <div class="container-fluid c-head ">
     <div class="container0">
         <div class="row align-items-center">
