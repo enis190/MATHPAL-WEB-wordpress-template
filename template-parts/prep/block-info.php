@@ -1,5 +1,5 @@
 <?php
-$exam          = ( is_page( 'act-prep-courses' ) ) ? 'act' : 'sat';
+$exam         = ( is_page( 'act-prep-courses' ) ) ? 'act' : 'sat';
 $defaults      = mp_prep_default_info( $exam );
 $info_title    = mp_prep_text( $block['info_title'] ?? '', $defaults['info_title'] );
 $info_lead     = mp_prep_text( $block['info_lead'] ?? '', $defaults['info_lead'] );
