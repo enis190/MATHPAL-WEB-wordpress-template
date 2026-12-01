@@ -4,7 +4,7 @@ $whatsapp = get_theme_mod('whatsapp_opcion');
 $whatsapp_link  = get_theme_mod('whatsapp_link_opcion');
 ?>
 
-<div class="cintillo_2026" role="region" aria-label="Promoción">
+<!-- <div class="cintillo_2026" role="region" aria-label="Promoción">
     <a href="https://www.mathpal.us/shop/" class="cintillo_2026__link">
         <div class="cintillo_2026__inner">
             <img
@@ -21,7 +21,7 @@ $whatsapp_link  = get_theme_mod('whatsapp_link_opcion');
                 decoding="async">
         </div>
     </a>
-</div> 
+</div>  -->
 <div class="container-fluid c-head ">
     <div class="container0">
         <div class="row align-items-center">
